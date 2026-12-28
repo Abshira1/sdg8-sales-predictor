@@ -37,8 +37,8 @@ This model is trained on synthetic data representing normal days only. Do not tr
 1. Download `SDG8_Small_Business_Sales_Predictor.ipynb` and `synthetic_shop_sales.csv` from this repository.
 2. Open [Google Colab](https://colab.research.google.com/), click **File > Upload notebook**, and upload `SDG8_Small_Business_Sales_Predictor.ipynb`.
 3. Upload `synthetic_shop_sales.csv` to the Colab **Files** panel (folder icon on the left), then click **Runtime > Run all**.
-  
-5. ## AI Usage Disclosure
+
+## AI Usage Disclosure
 AI assistance (Gemini) was used to help brainstorm the SDG 8 project idea, structure the Google Colab workflow to match the Core requirements (C1–C10), troubleshoot a Markdown vs. Code cell syntax error, and draft this README. All code cells were run, verified, and reviewed individually in Google Colab.
 
 ## Author
